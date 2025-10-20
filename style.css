@@ -1,0 +1,402 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.overlay
+{
+    width: 100%;
+    height: 380vh;
+    background: rgb(151, 60, 7);
+}
+/* nav-section */
+nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 2px solid black;
+}
+ nav h1
+{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+ nav ul
+{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+nav ul li a
+{
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+ul li a:hover
+{
+    color: rgb(0, 0, 0);
+}
+/* content section  */
+.header
+{
+
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+    width: 80%;
+    margin: auto;
+}
+
+.header p
+{
+    font-size: 30px;
+    font-weight: bold;
+}
+.word::before
+{
+    content: "";
+    font-size: 30px;
+    font-weight: normal;
+    animation: paragragh 15s linear infinite;
+    cursor: text;  
+    font-weight: bold;
+}
+.header h1
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 60px;
+    font-weight: bold;
+}
+.content
+{
+    display: grid;
+    grid-template-columns: repeat(3,400px);
+    place-items: center;
+    place-content: center;
+    gap: 30px;
+    height: max-content;
+    width: 100%;
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+    transition: 0.3s;
+    pointer-events: none;
+    margin-bottom: 30px;
+}
+.carde
+{
+    position: relative;
+    width: 380px;
+    height: 380px;
+    background-color: rgb(49, 74, 156);
+    border: 2px solid white;
+    border-radius: 10px;
+    transition: 0.5s;
+    pointer-events: auto;
+    animation: popup 0.7s ease forwards;
+}
+.layer
+{
+    position: absolute;
+    width: 100%;
+    height: 0;
+    background-color: rgba(9, 126, 120, 0.8) ;
+    bottom: 0;
+    left: 0;
+    border-radius: 10px;
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.carde:hover .layer
+{
+    height: 100%;
+    transition: 0.3s;
+}
+.carde img
+{
+    padding-bottom: 30px;
+    width: 320px;
+    height: 320px;
+    margin-top: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+.content:hover > .carde
+{
+    transform: scale(0.9);
+    opacity: 0.5;
+}
+.content:hover > .carde:hover
+{
+    transform: scale(1.1);
+    opacity: 1;
+    box-shadow: 5px 5px 10px black;
+}
+@keyframes big {
+    0%{
+        transform: scale(0.9);
+    }
+    100%{
+        transform: scale(1);
+    }
+  
+}
+@keyframes popup {
+    0%{
+        transform: scale(0);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+.layer h2
+{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.layer .icon
+{
+    color: white;
+    font-size: 50px;
+}
+.layer .icn 
+{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+}
+.layer p
+{
+    color: white;
+    font-size: 20px;
+    padding: 0 10px;
+    text-transform: capitalize;
+}
+@keyframes paragragh {
+    0%{
+        content: "D";
+    }
+    2%{
+        content: "De";
+    }
+    4%{
+        content: "Des";
+    }
+    6%{
+        content: "Desi";
+    }
+    8%{
+        content: "Desig";
+    }
+    10%{
+        content: "Design";
+    }
+    12%{
+        content: "Design" ;
+    }
+    14%{
+        content: "Desig";
+    }
+    16%{
+        content: "Desi";
+    }
+    18%{
+        content: "Des";
+    }
+    20%{
+        content: " De";
+    }
+    22%{
+        content: "D";
+    }
+    24%{
+        content: "";
+    }
+    26%{
+        content: "L";
+    }
+    28%{
+        content: "Li";
+    }
+    30%{
+        content: "Lif";
+    }
+    32%{
+        content: "Life";
+    }
+    34%{
+        content: "Life";
+    }
+    36%{
+        content: "Lif";
+    }
+    38%{
+        content: "Li";
+    }
+    40%{
+        content: "L";
+    }
+    42%{
+        content: "";
+    }
+    44%{
+        content: "H";
+    }
+    46%{
+        content: "Ho";
+    }
+    48%{
+        content: "Hom";
+    }
+    50%{
+        content: "Home";
+    }
+    52%{
+        content: "Home";
+    }
+    54%{
+        content: "Hom";
+    }
+    56%{
+        content: "Ho";
+    }
+    58%{
+        content: "H";
+    }
+    60%{
+        content: "";
+    }
+    62%{
+        content: "A";
+    }
+    64%{
+        content: "Ar";
+    }
+    66%{
+        content: "Art";
+    }
+    68%{
+        content: "Art";
+    }
+    70%{
+        content: "Ar";
+    }
+    72%{
+        content: "A";
+    }
+    74%{
+        content: "";
+    }
+    76%{
+        content: "C";
+    }
+    78%{
+        content: "Cr";
+    }
+    80%{
+        content: "Cra";
+    }
+    82%{
+        content: "Craf";
+    }
+    84%{
+        content: "Craft";
+    }
+    86%{
+        content: "Craft";
+    }
+    88%{
+        content: "Craf";
+    }
+    90%{
+        content: "Cra";
+    }
+    92%{
+        content: "Cr";
+    }
+    94%{
+        content: "C";
+    }
+    96%{
+        content: "";
+    }
+}
+footer
+{
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer p
+{
+    color: white;
+    text-align: center;
+    /* padding: 20px; */
+    font-size: 20px;
+
+}
+footer .social-media
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.about
+{
+    gap: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+footer .about a
+{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+footer .about a:hover
+{
+    color: rgb(151, 60, 7);
+}
+.social
+{
+    color: white;
+    font-size: 30px;
+    transition: 0.3s;
+}
+footer .social-media .social:hover
+{
+    color: rgb(151, 60, 7);
+}
